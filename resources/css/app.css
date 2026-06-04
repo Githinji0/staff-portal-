@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    .analytics {
+        --background: 0 0% 7%;
+        --foreground: 150 40% 90%;
+        --card: 148 40% 90%;
+        --card-foreground: 180 50% 8%;
+        --popover: 148 40% 90%;
+        --popover-foreground: 180 50% 8%;
+        --primary: 158 40% 25%;
+        --primary-foreground: 148 40% 90%;
+        --secondary: 160 30% 20%;
+        --secondary-foreground: 148 40% 90%;
+        --muted: 160 30% 85%;
+        --muted-foreground: 160 15% 35%;
+        --accent: 100 20% 63%;
+        --accent-foreground: 180 50% 8%;
+        --destructive: 0 70% 50%;
+        --destructive-foreground: 148 40% 90%;
+        --border: 160 20% 75%;
+        --input: 160 20% 75%;
+        --ring: 158 40% 35%;
+        --radius: 1.5rem;
+    }
+
+    :root {
+        --background: 0 0% 96%;
+        --foreground: 222.2 84% 4.9%;
+        --card: 0 0% 100%;
+        --card-foreground: 222.2 84% 4.9%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222.2 84% 4.9%;
+        --primary: 230 60% 50%;
+        --primary-foreground: 210 40% 98%;
+        --secondary: 210 40% 96.1%;
+        --secondary-foreground: 222.2 47.4% 11.2%;
+        --muted: 210 40% 96.1%;
+        --muted-foreground: 215.4 16.3% 46.9%;
+        --accent: 230 60% 96%;
+        --accent-foreground: 230 60% 40%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 214.3 31.8% 91.4%;
+        --input: 214.3 31.8% 91.4%;
+        --ring: 230 60% 50%;
+        --radius: 1rem;
+    }
+
+    .dark {
+        --background: 230 25% 8%;
+        --foreground: 210 40% 98%;
+        --card: 230 20% 12%;
+        --card-foreground: 210 40% 98%;
+        --popover: 230 20% 12%;
+        --popover-foreground: 210 40% 98%;
+        --primary: 230 60% 55%;
+        --primary-foreground: 210 40% 98%;
+        --secondary: 230 20% 18%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 230 20% 18%;
+        --muted-foreground: 215 20.2% 65.1%;
+        --accent: 230 30% 20%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 62.8% 40%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 230 20% 20%;
+        --input: 230 20% 20%;
+        --ring: 230 60% 55%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply overflow-hidden bg-background text-foreground;
+    }
+}
+
+@layer components {
+    .animate-delay-100 { animation-delay: 100ms; }
+    .animate-delay-200 { animation-delay: 200ms; }
+    .animate-delay-300 { animation-delay: 300ms; }
+    .animate-delay-400 { animation-delay: 400ms; }
+}
+
+
